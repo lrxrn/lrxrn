@@ -1,10 +1,13 @@
-aka **lrxrn** · [lrxrn.dev](https://lrxrn.dev) · [discord](https://discord.com/users/375599041284669452)
+<p align="center">
+  <a href="https://lrxrn.dev"><img src="website.svg" alt="lrxrn.dev" height="22"></a>
+  <a href="https://discord.com/users/375599041284669452"><img src="https://waiu.lrxrn.workers.dev/discord-button.svg" alt="Discord" height="22"></a>
+</p>
 
-<a href="https://discord.com/users/375599041284669452">
+<a href="https://lrxrn.dev">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://lanyard-profile-readme.vercel.app/api/375599041284669452?theme=dark&bg=0D0B14&borderRadius=12px&idleMessage=Most%20definitely%20idle.">
-    <img src="https://lanyard-profile-readme.vercel.app/api/375599041284669452?theme=light&bg=FAF9FC&borderRadius=12px&idleMessage=Most%20definitely%20idle." alt="My Discord status">
+    <source media="(max-width: 767px)" srcset="https://waiu.lrxrn.workers.dev/profile.svg?layout=stack">
+    <img src="https://waiu.lrxrn.workers.dev/profile.svg" alt="My Discord status and what I'm listening to on Spotify" width="100%">
   </picture>
 </a>
 
-<a href="https://lrxrn.dev/np"><img src="https://waiu.lrxrn.workers.dev/np.svg" alt="What I'm listening to on Spotify right now" width="560"></a>
+<p align="center"><sub>[ art: <a href="https://ascii.rest/deep-reef/">deep reef</a> &amp; <a href="https://ascii.rest/ocean-sunset/">ocean sunset</a> by <a href="https://github.com/bas3line">bas3line</a> · <a href="https://ascii.rest">ascii.rest</a> ]</sub></p>
