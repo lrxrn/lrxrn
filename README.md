@@ -1,4 +1,5 @@
 <p align="center">
+  <a href="mailto:me@lrxrn.dev"><img src="email.svg" alt="me@lrxrn.dev" height="22"></a>
   <a href="https://lrxrn.dev"><img src="website.svg" alt="lrxrn.dev" height="22"></a>
   <a href="https://discord.com/users/375599041284669452"><img src="https://waiu.lrxrn.workers.dev/discord-button.svg" alt="Discord" height="22"></a>
 </p>
