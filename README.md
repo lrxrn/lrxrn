@@ -11,4 +11,4 @@
   </picture>
 </a>
 
-<p align="center"><sub>[ art: <a href="https://ascii.rest/deep-reef/">deep reef</a> &amp; <a href="https://ascii.rest/ocean-sunset/">ocean sunset</a> by <a href="https://github.com/bas3line">bas3line</a> · <a href="https://ascii.rest">ascii.rest</a> ]</sub></p>
+<p align="center"><a href="https://ascii.rest"><img src="credit.svg" alt="art: deep reef and ocean sunset by bas3line, from ascii.rest" height="18"></a></p>
